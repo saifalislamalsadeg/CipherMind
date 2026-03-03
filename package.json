@@ -1,0 +1,14 @@
+{
+  "name": "cors-attack-poc",
+  "version": "2.0.0",
+  "description": "OpenSea CORS Exploit PoC - Security Research",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Security Researcher",
+  "license": "MIT"
+}
