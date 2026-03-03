@@ -59,6 +59,16 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'attack-page.html'));
 });
 
+// Serve IDOR & Email Test Page
+app.get('/test', (req, res) => {
+    res.sendFile(path.join(__dirname, 'idor-email-test.html'));
+});
+
+// Serve Advanced Test Page
+app.get('/advanced', (req, res) => {
+    res.sendFile(path.join(__dirname, 'advanced-test.html'));
+});
+
 // ============================================================================
 // RECEIVE STOLEN DATA
 // ============================================================================
@@ -482,8 +492,10 @@ app.listen(PORT, () => {
     console.log('\n' + '='.repeat(70));
     console.log('\x1b[31m%s\x1b[0m', '🔴 ATTACKER SERVER RUNNING');
     console.log('='.repeat(70));
-    console.log(`\nAttack Page:  http://localhost:${PORT}`);
-    console.log(`Dashboard:    http://localhost:${PORT}/admin`);
-    console.log(`API:          http://localhost:${PORT}/admin/data`);
+    console.log(`\nMain Page:      http://localhost:${PORT}`);
+    console.log(`IDOR Test:      http://localhost:${PORT}/test`);
+    console.log(`Advanced Test:  http://localhost:${PORT}/advanced`);
+    console.log(`Dashboard:      http://localhost:${PORT}/admin`);
+    console.log(`API:            http://localhost:${PORT}/admin/data`);
     console.log('\nWaiting for victims...\n');
 });
